@@ -1,6 +1,6 @@
 {
   "name": "jsonc-cli",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Read and modify JSONC documents. A CLI front-end for the jsonc-parser npm package",
   "main": "cli.js",
   "bin": {
